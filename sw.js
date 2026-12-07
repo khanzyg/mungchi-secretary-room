@@ -1,7 +1,7 @@
 /* 뭉치 비서실 — 오프라인 껍데기 캐시.
    암호문(index.html)과 정적 자산만 캐시한다. 복호화는 기기에서만 일어난다.
    CACHE 이름과 자산 파일명은 build.py 가 빌드마다 갱신한다(해시). */
-const CACHE = 'mungchi-room-20261206213125';
+const CACHE = 'mungchi-room-20261207213412';
 const SHELL = [
   "./",
   "./index.html",
